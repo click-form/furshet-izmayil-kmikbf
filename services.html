@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню — Фуршет</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Фуршет</a>
+      <nav class="main-nav" aria-label="Основна навігація">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" class="active" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Забронювати столик</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Відкрити меню">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="menu-page"><section class="menu-page-head"><span class="menu-kicker">Фуршет</span><h1 data-i18n="nav_menu">Меню</h1></section><section class="menu-photo-section"><div class="menu-photo-grid"><figure class="menu-photo-card"><a href="images/menu-1.jpg" target="_blank" rel="noopener" aria-label="Меню 1"><img src="images/menu-1.jpg" alt="Меню 1" loading="eager"></a><figcaption>1 / 5</figcaption></figure><figure class="menu-photo-card"><a href="images/menu-2.jpg" target="_blank" rel="noopener" aria-label="Меню 2"><img src="images/menu-2.jpg" alt="Меню 2" loading="eager"></a><figcaption>2 / 5</figcaption></figure><figure class="menu-photo-card"><a href="images/menu-3.jpg" target="_blank" rel="noopener" aria-label="Меню 3"><img src="images/menu-3.jpg" alt="Меню 3" loading="lazy"></a><figcaption>3 / 5</figcaption></figure><figure class="menu-photo-card"><a href="images/menu-4.jpg" target="_blank" rel="noopener" aria-label="Меню 4"><img src="images/menu-4.jpg" alt="Меню 4" loading="lazy"></a><figcaption>4 / 5</figcaption></figure><figure class="menu-photo-card"><a href="images/menu-5.jpg" target="_blank" rel="noopener" aria-label="Меню 5"><img src="images/menu-5.jpg" alt="Меню 5" loading="lazy"></a><figcaption>5 / 5</figcaption></figure></div></section></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>Фуршет</h3>
+        <p data-i18n="footer_desc">Кафе в Ізмаїлі з можливістю замовлення страв у закладі та на винос.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_nav_title">Навігація</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+          <li><a href="services.html" data-i18n="nav_menu">Меню</a></li>
+          <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_address_title">Адреса</h4>
+        <p>проспект Суворова, 43, Ізмаїл, Одеська область, Україна, 68601</p>
+        <p class="phone-footer">Тел: <a href="tel:+380484123031">+380 4841 23031</a></p>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; 2026 Фуршет. Всі права захищені.</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
