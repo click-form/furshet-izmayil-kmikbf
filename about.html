@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Про нас — Фуршет</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Фуршет</a>
+      <nav class="main-nav" aria-label="Основна навігація">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" class="active" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Забронювати столик</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Відкрити меню">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <header class="page-header">
+      <h1 data-i18n="about_heading">Про заклад</h1>
+      <p class="lead-text" data-i18n="about_lead">Детальна інформація про роботу кафе та відгуки відвідувачів.</p>
+    </header>
+
+    <div class="content-grid">
+      <div class="text-block">
+        <h2 data-i18n="about_sub_1">Опис та формат</h2>
+        <p data-i18n="about_p_1">«Фуршет» — затишне кафе домашньої кухні. Заклад працює щодня з 09:00 до 20:00, пропонуючи відвідувачам різноманітні страви, зокрема перші та другі страви, закуски, а також кондитерські солодощі.</p>
+        <p data-i18n="about_p_2">На основі 327 відгуків користувачів кафе має середній рейтинг 4.3 з 5. Гості закладу у своїх відгуках відзначають спокійну атмосферу, свіжу домашню їжу та приємний персонал. Серед популярних позицій та пропозицій згадуються страви за авторськими рецептами, зокрема кролик, а також кава та десерти.</p>
+        <p data-i18n="about_p_3">Заклад пропонує варіанти обслуговування як для споживання їжі в закладі, так і на винос. Інфраструктура та атмосфера підходять для сімейного відвідування з дітьми, групового відпочинку, туристів та студентів.</p>
+      </div>
+
+      <div class="reviews-block">
+        <h2 data-i18n="reviews_heading">Відгуки відвідувачів (Google Maps)</h2>
+        <div class="reviews-list">
+          <article class="review-item">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">«Очень вкусно, приятный персонал 🤗рекомендую 👍🏻👍🏻👍🏻»</p>
+            <span class="review-source" data-i18n="review_source">Відгук з Google Maps</span>
+          </article>
+          <article class="review-item">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">«Спокойная атмосфера ,домашняя еда .Всегда свежая и очень вкусная .Есть первое ,и второе ,также кондитерские сладости .Все по доступным ценам .Рекомендую 🥰Поварам респект 🔥🔥🔥»</p>
+            <span class="review-source" data-i18n="review_source">Відгук з Google Maps</span>
+          </article>
+          <article class="review-item">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">«Кафе домашней вкусной еды)Если хотите вкусно и не дорого покушать то Фуршет приходите)Очень вкусный кролик ,в городе вы не где не найдете такой вкусной еды по авторским рецептам❤️Спасибо ,было очень вкусно🥰обязательно прийдем ещё)»</p>
+            <span class="review-source" data-i18n="review_source">Відгук з Google Maps</span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>Фуршет</h3>
+        <p data-i18n="footer_desc">Кафе в Ізмаїлі з можливістю замовлення страв у закладі та на винос.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_nav_title">Навігація</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+          <li><a href="services.html" data-i18n="nav_menu">Меню</a></li>
+          <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_address_title">Адреса</h4>
+        <p>проспект Суворова, 43, Ізмаїл, Одеська область, Україна, 68601</p>
+        <p class="phone-footer">Тел: <a href="tel:+380484123031">+380 4841 23031</a></p>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; 2026 Фуршет. Всі права захищені.</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
